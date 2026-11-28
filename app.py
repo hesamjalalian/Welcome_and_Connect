@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 from datetime import datetime
 
-st.set_page_config(page_title="GraceConnect", layout="wide")
+st.set_page_config(page_title="Welcome & Connect", layout="wide")
 
 # ---------------------------
 # Colors and styling
