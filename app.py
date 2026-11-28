@@ -82,7 +82,7 @@ st.markdown("""
 # ---------------------------
 # App title
 # ---------------------------
-st.markdown("<h1>GraceConnect</h1>", unsafe_allow_html=True)
+st.markdown("<h1>Welcome & Connect</h1>", unsafe_allow_html=True)
 
 st.write("### Welcome to RIVERS Church Montreal")
 st.write("We are happy that you are here for the first time.")
