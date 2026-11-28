@@ -84,7 +84,7 @@ st.markdown("""
 # ---------------------------
 st.markdown("<h1>GraceConnect</h1>", unsafe_allow_html=True)
 
-st.write("### Welcome to Our Church!")
+st.write("### Welcome to RIVERS Church Montreal")
 st.write("We are happy that you are here for the first time.")
 st.write("Please complete this form so we can get to know you and stay in touch.")
 
