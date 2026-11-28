@@ -122,6 +122,7 @@ available_times = st.multiselect(
         "Morning (9 AM - 12 PM)",
         "Afternoon (12 PM - 5 PM)",
         "Evening (5 PM - 9 PM)"
+    ]
 )
 
 
